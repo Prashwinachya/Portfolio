@@ -1,72 +1,16 @@
-#  Hi, I'm Prashwin Prabhakar
+# React + Vite
 
-Welcome to my personal portfolio website!
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-##  About Me
+Currently, two official plugins are available:
 
-I'm a Computer Science Engineering student passionate about building modern web applications, AI-powered solutions, and creative user experiences.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-I enjoy exploring new technologies and transforming ideas into real-world projects.
+## React Compiler
 
----
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-##  Portfolio
+## Expanding the ESLint configuration
 
-Visit my portfolio here:
-https://www.vprashwinpj.me/
----
-
-## 🛠Tech Stack
-
-- React
-- TypeScript
-- Vite
-- Tailwind CSS
-- JavaScript
-- HTML5
-- CSS3
-
----
-
-## Features
-
-- Responsive Design
-- Modern UI/UX
-- Smooth Animations
-- Projects Showcase
-- Skills Section
-- Contact Form
-- Resume Download
-
----
-
-##  Projects
-
-Some of the featured projects include:
-
-- AI-Powered Biometric Vote Fraud Detection System
-- Career Guidance System
-- Personal Finance Management System
-- Web Development Projects
-
----
-
-## Contact
-
-Email:
-prashwinpvt12@example.com
-
-LinkedIn:
-https://linkedin.com/in/prashwinpj
-
-GitHub:
-https://github.com/Prashwinachya
-
----
-
-⭐ If you like this project, consider giving it a star.
-
-![React](https://img.shields.io/badge/React-19-blue?logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)
-![Vite](https://img.shields.io/badge/Vite-purple?logo=vite)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-38BDF8?logo=tailwind-css)
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
